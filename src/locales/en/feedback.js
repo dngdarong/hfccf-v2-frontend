@@ -1,0 +1,28 @@
+export default {
+  confirm: {
+    title: 'Please confirm',
+    cancel: 'Cancel',
+    confirm: 'Confirm',
+    logout: 'Are you sure you want to log out?',
+    createUser: 'Create this user account?',
+    updateUser: 'Save these user changes?',
+    assignRoles: 'Apply these role assignments?',
+    activateUser: 'Activate this user account?',
+    suspendUser: 'Suspend this user account?',
+    changePassword: 'Change your password now?',
+  },
+  notifications: {
+    success: 'Success',
+    info: 'Information',
+    warning: 'Warning',
+    error: 'Error',
+    loggedOut: 'You have been logged out.',
+    userCreated: 'User created successfully.',
+    userUpdated: 'User updated successfully.',
+    rolesUpdated: 'Role assignments updated successfully.',
+    accountActivated: 'User account activated.',
+    accountSuspended: 'User account suspended.',
+    passwordChanged: 'Password changed successfully.',
+    refreshFailed: 'The change succeeded, but the list could not be refreshed.',
+  },
+}

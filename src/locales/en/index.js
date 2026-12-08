@@ -1,0 +1,11 @@
+export default {
+  app: { name: 'Hope for Cambodian Children Foundation', foundationStatus: 'HFCCF V2 workspace' }, language: { label: 'Language' },
+  nav: { dashboard: 'Dashboard', users: 'User Management', profile: 'My Profile', menu: 'Open navigation' },
+  auth: { loginTitle: 'Welcome back', loginSubtitle: 'Sign in to the HFCCF management system.', email: 'Email address', emailPlaceholder: "name{'@'}example.org", password: 'Password', confirmPassword: 'Confirm password', login: 'Sign in', logout: 'Log out' },
+  dashboard: { title: 'Dashboard', subtitle: 'Your account and authorized workspace overview.', account: 'Account', accountDescription: 'Authenticated session active.', authorization: 'Authorization', authorizationDescription: 'Permissions are scoped by department.', health: 'API status' },
+  users: { title: 'User Management', subtitle: 'Manage accounts within your authorized scope.', create: 'Create user', createTitle: 'Create user', editTitle: 'Edit user', edit: 'Edit', suspend: 'Suspend', activate: 'Activate', search: 'Search name or email', resultCount: '{count} users', name: 'Name', email: 'Email', department: 'Department', status: 'Status', roles: 'Roles', statuses: { active: 'Active', inactive: 'Inactive', suspended: 'Suspended' } },
+  profile: { title: 'My Profile', account: 'Account information', changePassword: 'Change password', currentPassword: 'Current password', newPassword: 'New password', confirmPassword: 'Confirm new password', updatePassword: 'Update password', passwordChanged: 'Password updated successfully.' },
+  common: { actions: 'Actions', loading: 'Loading…', empty: 'No records found.', save: 'Save', previous: 'Previous', next: 'Next', global: 'Global' }, validation: { required: 'Email and password are required.', field: 'Please review the highlighted fields.' },
+  errors: { invalidCredentials: 'The provided credentials are invalid.', forbidden: 'You are not authorized to view this page.', notFound: 'The requested page was not found.', rateLimited: 'Too many attempts. Please try again later.', validation: 'Please correct the submitted information.', server: 'The service is temporarily unavailable.' },
+  health: { check: 'Check API health', not_checked: 'Not checked', checking: 'Checking…', ok: 'API is healthy.', unavailable: 'API is unavailable.' },
+}

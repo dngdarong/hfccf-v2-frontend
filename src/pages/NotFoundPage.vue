@@ -1,0 +1,1 @@
+<template><main class="center-page"><section class="empty-panel"><span class="large-icon pi pi-search" /><h1>404</h1><p>{{ $t('errors.notFound') }}</p><RouterLink class="button-link" to="/dashboard">{{ $t('nav.dashboard') }}</RouterLink></section></main></template>

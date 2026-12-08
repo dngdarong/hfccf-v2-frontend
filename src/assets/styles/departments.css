@@ -1,0 +1,40 @@
+.app-shell {
+  --department-accent: var(--hope-cyan);
+  --department-accent-soft: var(--brand-primary-soft);
+  --department-accent-foreground: var(--brand-primary-dark);
+  --department-accent-hover: var(--brand-primary-dark);
+  --department-accent-border: var(--hope-cyan);
+  --department-accent-focus: rgba(0,174,239,.18);
+  --department-on-accent: #ffffff;
+}
+
+.app-shell .sidebar a.router-link-active,
+.app-shell .sidebar a:hover {
+  color: var(--department-accent-foreground);
+  background: var(--department-accent-soft);
+}
+
+.app-shell .avatar,
+.app-shell .dashboard-banner {
+  background: linear-gradient(120deg, var(--department-accent), var(--department-accent-hover));
+}
+
+.app-shell .text-button,
+.app-shell .stat-icon {
+  color: var(--department-accent-foreground);
+}
+
+.app-shell .dashboard-banner .eyebrow,
+.app-shell .dashboard-banner > i {
+  color: var(--hope-yellow);
+}
+
+.app-shell .role-option.selected {
+  color: var(--department-on-accent);
+  border-color: var(--department-accent-border);
+  background: var(--department-accent);
+}
+
+.app-shell .department-accent-control:focus-visible {
+  outline-color: var(--department-accent-focus);
+}

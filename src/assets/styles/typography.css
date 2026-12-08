@@ -1,0 +1,61 @@
+html,
+body,
+#app {
+  font-family: var(--font-sans);
+  font-size: 100%;
+  line-height: var(--line-height-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang='km'],
+html.locale-kh {
+  --font-sans: var(--font-khmer);
+  --line-height-body: 1.8;
+  --line-height-heading: 1.55;
+  font-size: 100%;
+}
+
+html[lang='km'] body,
+html.locale-kh body {
+  letter-spacing: 0;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+.p-component {
+  font-family: var(--font-sans);
+}
+
+/* Keep PrimeIcons independent from the application text font. */
+.pi,
+.p-icon,
+.p-icon-wrapper {
+  font-family: 'primeicons' !important;
+}
+
+h1 { font-size: var(--font-size-page-title); font-weight: 700; line-height: var(--line-height-heading); }
+h2 { font-size: var(--font-size-section-title); font-weight: 600; line-height: var(--line-height-heading); }
+h3, .p-card-title { font-size: var(--font-size-card-title); font-weight: 600; line-height: var(--line-height-heading); }
+label, .p-button, .p-inputtext, .p-password-input, .p-select, .p-multiselect { font-size: var(--font-size-label); }
+body, .p-dialog, .p-toast, .p-datatable, .p-paginator { font-size: var(--font-size-body); }
+.eyebrow, .p-datatable-thead > tr > th { font-weight: 600; }
+.muted, .p-toast-detail { line-height: var(--line-height-body); }
+
+html[lang='km'] .p-button,
+html.locale-kh .p-button,
+html[lang='km'] label,
+html.locale-kh label { font-size: var(--font-size-khmer-control); }
+
+.p-dialog .p-dialog-title { font-size: var(--font-size-dialog-title); font-weight: 600; line-height: var(--line-height-heading); }
+.p-datatable-thead > tr > th { font-size: var(--font-size-table-header); }
+.p-datatable-tbody > tr > td { font-size: var(--font-size-table-body); }
+.p-tag, .p-badge, .p-chip { line-height: 1.35; }
+
+html[lang='km'] :where(.p-dialog, .p-toast, .p-menu, .p-select-overlay, .p-multiselect-overlay, .p-datatable, .p-paginator),
+html.locale-kh :where(.p-dialog, .p-toast, .p-menu, .p-select-overlay, .p-multiselect-overlay, .p-datatable, .p-paginator) {
+  line-height: 1.8;
+}

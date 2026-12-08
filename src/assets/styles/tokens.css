@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  --hope-lime: #8dc63f;
+  --hope-cyan: #00aeef;
+  --hope-red: #ed1c24;
+  --hope-yellow: #fdc116;
+  --hope-dark: #1d1d1b;
+  --hope-light: #f2f4f7;
+  --brand-primary: var(--hope-cyan);
+  --brand-primary-dark: #0b8bc2;
+  --brand-primary-soft: #e8f8fd;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --border: #e2e8f0;
+  --text: var(--hope-dark);
+  --text-muted: #64748b;
+  --danger: var(--hope-red);
+  --success: #3f9b4f;
+  --radius: .75rem;
+  --shadow-sm: 0 8px 24px rgba(15, 23, 42, .06);
+  --shadow-lg: 0 24px 60px rgba(15, 23, 42, .12);
+  --font-latin: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-khmer: 'Kantumruy Pro', 'Khmer OS Siemreap', 'Khmer OS Battambang', 'Leelawadee UI', sans-serif;
+  --font-sans: var(--font-latin);
+  --line-height-body: 1.6;
+  --line-height-heading: 1.35;
+  --font-size-page-title: clamp(1.75rem, 3vw, 1.875rem);
+  --font-size-section-title: 1.5rem;
+  --font-size-card-title: 1.125rem;
+  --font-size-dialog-title: 1.25rem;
+  --font-size-body: .875rem;
+  --font-size-label: .875rem;
+  --font-size-khmer-control: .9375rem;
+  --font-size-table-header: .8125rem;
+  --font-size-table-body: .875rem;
+  --font-size-caption: .8125rem;
+}
+
+html, body, #app { color-scheme: light; }
+html[lang='km'], html.locale-kh { --font-sans: var(--font-khmer); --line-height-body: 1.8; --line-height-heading: 1.55; }

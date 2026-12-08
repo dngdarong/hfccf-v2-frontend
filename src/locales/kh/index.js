@@ -1,0 +1,11 @@
+export default {
+  app: { name: 'Hope for Cambodian Children Foundation', foundationStatus: 'ប្រព័ន្ធ HFCCF V2' }, language: { label: 'ភាសា' },
+  nav: { dashboard: 'ផ្ទាំងគ្រប់គ្រង', users: 'គ្រប់គ្រងអ្នកប្រើប្រាស់', profile: 'ប្រវត្តិរូបរបស់ខ្ញុំ', menu: 'បើកម៉ឺនុយ' },
+  auth: { loginTitle: 'សូមស្វាគមន៍', loginSubtitle: 'ចូលប្រើប្រព័ន្ធគ្រប់គ្រង HFCCF។', email: 'អ៊ីមែល', emailPlaceholder: "name{'@'}example.org", password: 'ពាក្យសម្ងាត់', confirmPassword: 'បញ្ជាក់ពាក្យសម្ងាត់', login: 'ចូលប្រើ', logout: 'ចាកចេញ' },
+  dashboard: { title: 'ផ្ទាំងគ្រប់គ្រង', subtitle: 'ព័ត៌មានគណនី និងសិទ្ធិដែលអ្នកអាចប្រើប្រាស់។', account: 'គណនី', accountDescription: 'បានចូលប្រើដោយជោគជ័យ។', authorization: 'សិទ្ធិប្រើប្រាស់', authorizationDescription: 'សិទ្ធិត្រូវបានកំណត់តាមផ្នែក។', health: 'ស្ថានភាព API' },
+  users: { title: 'គ្រប់គ្រងអ្នកប្រើប្រាស់', subtitle: 'គ្រប់គ្រងគណនីក្នុងវិសាលភាពដែលអ្នកមានសិទ្ធិ។', create: 'បង្កើតអ្នកប្រើប្រាស់', createTitle: 'បង្កើតអ្នកប្រើប្រាស់', editTitle: 'កែសម្រួលអ្នកប្រើប្រាស់', edit: 'កែសម្រួល', suspend: 'ផ្អាក', activate: 'ដំណើរការ', search: 'ស្វែងរកឈ្មោះ ឬអ៊ីមែល', resultCount: 'អ្នកប្រើប្រាស់ {count} នាក់', name: 'ឈ្មោះ', email: 'អ៊ីមែល', department: 'ផ្នែក', status: 'ស្ថានភាព', roles: 'តួនាទី', statuses: { active: 'សកម្ម', inactive: 'អសកម្ម', suspended: 'បានផ្អាក' } },
+  profile: { title: 'ប្រវត្តិរូបរបស់ខ្ញុំ', account: 'ព័ត៌មានគណនី', changePassword: 'ប្តូរពាក្យសម្ងាត់', currentPassword: 'ពាក្យសម្ងាត់បច្ចុប្បន្ន', newPassword: 'ពាក្យសម្ងាត់ថ្មី', confirmPassword: 'បញ្ជាក់ពាក្យសម្ងាត់ថ្មី', updatePassword: 'ធ្វើបច្ចុប្បន្នភាព', passwordChanged: 'បានប្តូរពាក្យសម្ងាត់ដោយជោគជ័យ។' },
+  common: { actions: 'សកម្មភាព', loading: 'កំពុងផ្ទុក…', empty: 'រកមិនឃើញទិន្នន័យ។', save: 'រក្សាទុក', previous: 'មុន', next: 'បន្ទាប់', global: 'ទូទាំងប្រព័ន្ធ' }, validation: { required: 'សូមបំពេញអ៊ីមែល និងពាក្យសម្ងាត់។', field: 'សូមពិនិត្យព័ត៌មានដែលបានបញ្ចូល។' },
+  errors: { invalidCredentials: 'ព័ត៌មានចូលប្រើមិនត្រឹមត្រូវទេ។', forbidden: 'អ្នកមិនមានសិទ្ធិមើលទំព័រនេះទេ។', notFound: 'រកមិនឃើញទំព័រដែលបានស្នើ។', rateLimited: 'ការសាកល្បងច្រើនពេក។ សូមព្យាយាមម្ដងទៀតពេលក្រោយ។', validation: 'សូមកែព័ត៌មានដែលបានបញ្ចូល។', server: 'សេវាកម្មមិនអាចប្រើបានជាបណ្តោះអាសន្ន។' },
+  health: { check: 'ពិនិត្យសុខភាព API', not_checked: 'មិនទាន់ពិនិត្យ', checking: 'កំពុងពិនិត្យ…', ok: 'API ដំណើរការល្អ។', unavailable: 'API មិនអាចប្រើបាន។' },
+}
